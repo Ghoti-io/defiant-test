@@ -94,9 +94,9 @@ The tests in [`tests/`](tests) check that:
 
 - **Any whole number standing alone counts as an internal id**, a year or a price
   included. Test with pages that have none.
-- **The lint looks for five words, and does not understand code.** They are
-  `unescaped-output`, `unfiltered-read`, `string-query`, `unsigned-form` and
-  `direct-storage`. A line that also says `unsafe` passes.
+- **The lint looks for five words, and does not understand code.** A line with
+  one of them fails unless it also says `unsafe`, as the next line does:
+  `unescaped-output`, `unfiltered-read`, `string-query`, `unsigned-form`, `direct-storage` (`unsafe`).
 - **The lint stops at the first problem.** It gives you the line, counting from 1,
   and which of the five words it found.
 
